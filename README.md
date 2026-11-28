@@ -146,6 +146,7 @@
 
 # Hackathon Notebooks
 
+- [Pitch-by-Pitch Statcast Feature Design: Orthogonal Raw-Aggregate Attributes Across 11 MLB Seasons](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/%20pitch-level-statcast-kinematics-feature-synthesis.ipynb)
 - [Empirical Soccer Telemetry: Multi-Vendor Spatial Kinematics and Tactical Phase Engineering](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/multi-vendor-soccer-spatial-telemetry-engineering.ipynb)
 - [Physical-Engineering Design Synthesis via Deterministic Feasibility Auditing](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/code-gated-agent-harness-physical-engineering.ipynb)
 - [Kinematic Translation Engine: Decoding 10 Hz Combine Sensor Dynamics into In-Game Separation](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/nfl-bdb-2027-kinematic-translation.ipynb)
