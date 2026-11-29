@@ -172,6 +172,7 @@
 
 # Competition Notebooks
 
+- [Physics-Informed Neural Network Design Optimization of a Low-Friction Tilting-Pad Thrust Bearing](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/%20hydrodynamic-thrust-bearing-pinn-fvm-optimization.ipynb)
 - [Quantitative Granulometry from Surface Photographs: Scale-Calibrated Multi-Modal Learning for Soil Grain Size Distribution Prediction](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/wasserstein1-soil-granulometry-dual-scale-mil.ipynb)
 - [Quantifying the Marginal Predictive Value of External ERA5 Atmospheric and Soil Modalities in MESOGEOS HandoffLSTM](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/era5-fire-weather-ablation-mesogeos-handoff-lstm.ipynb)
 - [Asynchronous Generalist Gaming Agent: A Physics-Informed Multi-Tier Decision Architecture](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/%20asynchronous-multi-tier-visual-control.ipynb)
