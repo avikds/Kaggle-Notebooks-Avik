@@ -1,5 +1,6 @@
 # Kaggle Notebooks
 
+- [Electrochemical Degradation, Anomaly Detection & Remaining Useful Life Prognostics in Energy Storage Cells](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/pinn-eis-liion-anomaly-rul-prognostics.ipynb)
 - [Multimodal Fusion of In-Process Sensor Telemetry, Infrared Thermography & Optical Macro-Imaging](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/multimodal-spot-weld-telemetry-imaging.ipynb)
 - [Jet Flavour Identification on LHC: Deep Attentive Architectures for Multi-Class Hadron Tagging](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/lhc-jet-flavour-tagging-transformer.ipynb)
 - [Constitutive Modeling for Structural Material Selection in Electric Vehicle Chassis Design](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/constitutive-modeling-material-selection.ipynb)
