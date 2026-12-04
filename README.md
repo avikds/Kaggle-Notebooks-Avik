@@ -173,6 +173,7 @@
 
 # Competition Notebooks
 
+- [Bounded Straight-Line Program Synthesis for Multi-Target Arithmetic Chains: Santa 2026 - The Elf Calculator](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/bounded-slp-synthesis-santa-2026.ipynb)
 - [Employee Attrition Risk Modeling: A Multi-Paradigm Statistical, Dynamical, and Deep Tabular Framework](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/employee-attrition-psychometric-gbdt-deep-tabular.ipynb)
 - [Physics-Informed Neural Network Design Optimization of a Low-Friction Tilting-Pad Thrust Bearing](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/%20hydrodynamic-thrust-bearing-pinn-fvm-optimization.ipynb)
 - [Quantitative Granulometry from Surface Photographs: Scale-Calibrated Multi-Modal Learning for Soil Grain Size Distribution Prediction](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/wasserstein1-soil-granulometry-dual-scale-mil.ipynb)
