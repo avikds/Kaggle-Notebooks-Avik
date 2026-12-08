@@ -174,6 +174,7 @@
 
 # Competition Notebooks
 
+- [Cross-Building HVAC Optimal Control via Physics-Informed Model Predictive Control & Permutation-Invariant Residual Neural Policies](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/physics-informed-mpc-rls-cross-building-hvac.ipynb)
 - [End-to-End Neuro-Symbolic & Information-Set MCTS Agent for the Pokémon Trading Card Game AI Battle Challenge](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/ptcg-neuro-symbolic-ismcts-agent.ipynb)
 - [Real-Time Generalist Control in Non-Pausing Browser Environments: Closed-Loop Optical Flow & Non-Stationary Contextual Bandits](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/gga-optical-flow-agency-ucb1-realtime-pomdp.ipynb)
 - [Bounded Straight-Line Program Synthesis for Multi-Target Arithmetic Chains: Santa 2026 - The Elf Calculator](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/bounded-slp-synthesis-santa-2026.ipynb)
