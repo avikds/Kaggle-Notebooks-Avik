@@ -1,5 +1,6 @@
 # Kaggle Notebooks
 
+- [Millisecond Pulsar Timing Array Analysis & Stochastic Gravitational-Wave Background Characterization: NANOGrav](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/nanograv-15yr-gwb-hellings-downs-analysis.ipynb)
 - [Physics-Informed Spectral, State-Space & Deep Sequence Modeling of Simulated GRACE Accelerometer Observations](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/grace-acc1b-spectral-kalman-deep-forecasting.ipynb)
 - [Electrochemical Degradation, Anomaly Detection & Remaining Useful Life Prognostics in Energy Storage Cells](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/pinn-eis-liion-anomaly-rul-prognostics.ipynb)
 - [Multimodal Fusion of In-Process Sensor Telemetry, Infrared Thermography & Optical Macro-Imaging](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/multimodal-spot-weld-telemetry-imaging.ipynb)
