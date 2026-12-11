@@ -1,5 +1,6 @@
 # Kaggle Notebooks
 
+- [Astrophysical Analysis, Representation Learning & Quantum Kernel Classification of NASA Supermassive Black Hole FITS](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/multiband-smbh-fits-morphology-pinn-qml.ipynb)
 - [Spatiotemporal Geodynamic, Spectral & Physics-Informed ML Analysis of the AIUB-G3P GRACE Monthly Gravity Field](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/aiub-g3p-grace-geodynamics-eof-imputation.ipynb)
 - [Millisecond Pulsar Timing Array Analysis & Stochastic Gravitational-Wave Background Characterization: NANOGrav](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/nanograv-15yr-gwb-hellings-downs-analysis.ipynb)
 - [Physics-Informed Spectral, State-Space & Deep Sequence Modeling of Simulated GRACE Accelerometer Observations](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/grace-acc1b-spectral-kalman-deep-forecasting.ipynb)
