@@ -1,5 +1,6 @@
 # Kaggle Notebooks
 
+- [Interferometric Aperture Synthesis, Closure-Invariant Modeling, and Horizon-Scale Reconstruction of M87*](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/m87-eht-vlbi-closure-invariant-imaging.ipynb)
 - [Global Terrestrial & Marine Heat Flow: Geostatistical Characterization and Physics-Informed Neural Modeling](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/planetary-heat-flux-geostatistics-fourier-pinn.ipynb)
 - [Astrophysical Analysis, Representation Learning & Quantum Kernel Classification of NASA Supermassive Black Hole FITS](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/multiband-smbh-fits-morphology-pinn-qml.ipynb)
 - [Spatiotemporal Geodynamic, Spectral & Physics-Informed ML Analysis of the AIUB-G3P GRACE Monthly Gravity Field](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/aiub-g3p-grace-geodynamics-eof-imputation.ipynb)
