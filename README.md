@@ -154,6 +154,7 @@
 
 # Hackathon Notebooks
 
+- [Quantitative Force Composition and Decentralized Policy Optimization for 3v3 Multi-Agent Combat in Fortify Dojo v15](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/fortify-surrogate-3v3-multi-agent-combat.ipynb)
 - [Multimodal Adoption Velocity Triage, Visual Engagement Scoring & Anti-Abuse Micro-Sponsorship Architecture for PetFinder.my](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/multimodal-adoption-triage-pawpularity-modeling.ipynb)
 - [Pitch-by-Pitch Statcast Feature Design: Orthogonal Raw-Aggregate Attributes Across 11 MLB Seasons](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/%20pitch-level-statcast-kinematics-feature-synthesis.ipynb)
 - [Empirical Soccer Telemetry: Multi-Vendor Spatial Kinematics and Tactical Phase Engineering](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/multi-vendor-soccer-spatial-telemetry-engineering.ipynb)
