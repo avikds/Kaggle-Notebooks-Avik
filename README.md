@@ -182,6 +182,7 @@
 
 # Competition Notebooks
 
+- [Longitudinal Multi-Task Prediction of 48-Month Total Knee Replacement and Radiographic Osteoarthritis Progression](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/oai-knee-oa-multitask-survival-tkr.ipynb)
 - [Cross-Table Manifold Geometry, Copula Conformity, and Transductive Density-Ratio Modeling for the Dal Tabular Turing Test](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/dal-tabular-turing-cross-table-manifold-copula.ipynb)
 - [Multi-Modal Fibre-Optic Road-Vehicle Passage Detection: Physics-Informed Riemannian Kinematics & Spatio-Temporal Radon-CNN Filtering](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/riemannian-sop-radon-das-vehicle-sensing.ipynb)
 - [Cross-Building HVAC Optimal Control via Physics-Informed Model Predictive Control & Permutation-Invariant Residual Neural Policies](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/physics-informed-mpc-rls-cross-building-hvac.ipynb)
