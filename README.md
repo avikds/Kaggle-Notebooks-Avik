@@ -1,6 +1,5 @@
 # Kaggle Notebooks
 
-- [Spectrophotometric, Noise-Physics, Morphological & Self-Supervised Analysis of JWST NIRCam F444W/F470N Imaging of NGC 332](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/jwst-nircam-ngc3324-photometry-noise-unet.ipynb)
 - [Orbital Geomorphological Classification of Mars Using MRO/HiRISE Imagery: Spectral-Topological Feature Analysis](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/hirise-mars-landforms-spectral-dl-calibration.ipynb)
 - [Magnetospheric Electron Density Modeling and Geomagnetic Field Calibration from IMAGE RPI Passive Plasma Emissions](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/magnetospheric-electron-density-t96-calibration.ipynb)
 - [Thermodynamic State-Space Analysis & Physics-Informed Neural Modeling of NASA GEOS-5 FP Land Surface Forcing](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/nasa-geos5-land-forcing-decadal-pinn-eof-analysis.ipynb)
@@ -152,6 +151,7 @@
 - [Worldwide Temperature Trends & Climate Forecasting](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/global-temperature-trends-and-climate-forecasting.ipynb)
 - [E-Commerce Home Surveillance Market Intelligence](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/home-surveillance-market-intelligence.ipynb)
 - [UFC Fight Data Analysis & Prediction Through 2026](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/ufc-fight-data-analysis-and-prediction.ipynb)
+- [Spectrophotometric, Noise-Physics, Morphological & Self-Supervised Analysis of JWST NIRCam F444W/F470N Imaging of NGC 332](https://www.kaggle.com/code/avikdas567/jwst-nircam-ngc-3324-calibration-psf-psd-unet)
 
 ---
 
