@@ -151,6 +151,7 @@
 - [Worldwide Temperature Trends & Climate Forecasting](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/global-temperature-trends-and-climate-forecasting.ipynb)
 - [E-Commerce Home Surveillance Market Intelligence](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/home-surveillance-market-intelligence.ipynb)
 - [UFC Fight Data Analysis & Prediction Through 2026](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/ufc-fight-data-analysis-and-prediction.ipynb)
+- [Spectrophotometric, Noise-Physics, Morphological, and Self-Supervised Analysis of JWST NIRCam F444W/F470N Imaging of NGC 332](https://www.kaggle.com/code/avikdas567/jwst-nircam-ngc-3324-calibration-psf-psd-unet)
 
 ---
 
