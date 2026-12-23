@@ -1,5 +1,6 @@
 # Kaggle Notebooks
 
+- [Global Radiative Energy Budget, Cloud-Aerosol Forcing & Surrogate Modeling of NASA GEOS-FP Single-Level Diagnostics](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/geos-fp-radiation-budget-pinn-diagnostics.ipynb)
 - [Orbital Geomorphological Classification of Mars Using MRO/HiRISE Imagery: Spectral-Topological Feature Analysis](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/hirise-mars-landforms-spectral-dl-calibration.ipynb)
 - [Magnetospheric Electron Density Modeling and Geomagnetic Field Calibration from IMAGE RPI Passive Plasma Emissions](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/magnetospheric-electron-density-t96-calibration.ipynb)
 - [Thermodynamic State-Space Analysis & Physics-Informed Neural Modeling of NASA GEOS-5 FP Land Surface Forcing](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/nasa-geos5-land-forcing-decadal-pinn-eof-analysis.ipynb)
