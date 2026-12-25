@@ -186,6 +186,7 @@
 
 # Competition Notebooks
 
+- [Two-Boundary Retrodiction in Dissipative Chaotic Flows: Physics-Constrained 4D-Var & Uncertainty-Aware Neural Smoothers](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/chaotic-retrodiction-4dvar-tempered-smc-bigru.ipynb)
 - [Early Progression-Free Survival Prediction in Breast Cancer: Domain-Invariant Landmark Survival & Multi-Paradigm Modeling](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/novartis-breast-cancer-landmark-pfs-cox-aft.ipynb)
 - [Longitudinal Multi-Task Prediction of 48-Month Total Knee Replacement and Radiographic Osteoarthritis Progression](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/oai-knee-oa-multitask-survival-tkr.ipynb)
 - [Cross-Table Manifold Geometry, Copula Conformity, and Transductive Density-Ratio Modeling for the Dal Tabular Turing Test](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/dal-tabular-turing-cross-table-manifold-copula.ipynb)
