@@ -186,6 +186,7 @@
 
 # Competition Notebooks
 
+- [Learning a Noisy Finite-State Transducer with Length Generalization: End-to-End Solution for The Hidden Rule](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/the-hidden-rule-stochastic-automata.ipynb)
 - [Two-Boundary Retrodiction in Dissipative Chaotic Flows: Physics-Constrained 4D-Var & Uncertainty-Aware Neural Smoothers](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/chaotic-retrodiction-4dvar-tempered-smc-bigru.ipynb)
 - [Early Progression-Free Survival Prediction in Breast Cancer: Domain-Invariant Landmark Survival & Multi-Paradigm Modeling](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/novartis-breast-cancer-landmark-pfs-cox-aft.ipynb)
 - [Longitudinal Multi-Task Prediction of 48-Month Total Knee Replacement and Radiographic Osteoarthritis Progression](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/oai-knee-oa-multitask-survival-tkr.ipynb)
