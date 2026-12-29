@@ -1,5 +1,6 @@
 # Kaggle Notebooks
 
+- [Radiative Transfer Physics, Orbital Geometry & Extreme Value Statistics of Global Active Fire Observations](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/modis-viirs-global-fire-radiative-physics-evt-pinn.ipynb)
 - [Global Radiative Energy Budget, Cloud-Aerosol Forcing & Surrogate Modeling of NASA GEOS-FP Single-Level Diagnostics](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/geos-fp-radiation-budget-pinn-diagnostics.ipynb)
 - [Orbital Geomorphological Classification of Mars Using MRO/HiRISE Imagery: Spectral-Topological Feature Analysis](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/hirise-mars-landforms-spectral-dl-calibration.ipynb)
 - [Magnetospheric Electron Density Modeling and Geomagnetic Field Calibration from IMAGE RPI Passive Plasma Emissions](https://github.com/avikds/Kaggle-Notebooks-Avik/blob/main/magnetospheric-electron-density-t96-calibration.ipynb)
